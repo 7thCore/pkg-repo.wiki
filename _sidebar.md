@@ -1,5 +1,5 @@
 [[Home]]
 
-[[Arch Repo]]
+[[Arch based repository]]
 
-[[Debian Repo]]
+[[Debian based repository]]

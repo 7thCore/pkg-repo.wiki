@@ -1,4 +1,4 @@
-# Arch based distro
+# Arch based repository
 
 Edit `/etc/pacman.conf`and add the following line to the bottom of the file:
 
@@ -15,3 +15,5 @@ Server = https://raw.githubusercontent.com/7thCore/pkg-repo/pkg-arch
 ```
 
 You can now install the script by running `pacman -Sy <name-of-script>`
+
+-------------------------

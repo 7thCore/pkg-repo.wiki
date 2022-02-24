@@ -1,4 +1,4 @@
-# Debian based distro
+# Debian based repository
 
 Then create a new file at `/etc/apt/sources.list.d/seventhcore-scripts-repo.list` and add the following content:
 
