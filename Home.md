@@ -10,4 +10,6 @@ Repository containing pre-built packages of my scripts for Arch and Debian based
 
 [[Debian based repository]]
 
+[[License]]
+
 -------------------------

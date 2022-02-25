@@ -12,6 +12,6 @@ Now create a new file at `/etc/apt/sources.list.d/seventhcore-scripts-repo.list`
 deb [signed-by=/usr/share/keyrings/seventhcore-scripts-repo.gpg] https://raw.githubusercontent.com/7thCore/pkg-repo/pkg-debian stable main
 ```
 
-You can now install the script by running `apt update` and after that `apt install <name-of-script>`
+You can now install any of my scripts by running `apt update` and after that `apt install <name-of-script>`
 
 -------------------------

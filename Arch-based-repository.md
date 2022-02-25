@@ -14,6 +14,6 @@ SigLevel = Optional TrustAll
 Server = https://raw.githubusercontent.com/7thCore/pkg-repo/pkg-arch
 ```
 
-You can now install the script by running `pacman -Sy <name-of-script>`
+You can now install any of my scripts by running `pacman -Sy <name-of-script>`
 
 -------------------------
